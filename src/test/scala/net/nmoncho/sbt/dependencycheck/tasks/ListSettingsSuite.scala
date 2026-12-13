@@ -44,6 +44,8 @@ class ListSettingsSuite extends munit.FunSuite {
       |	analyzer.bundle.audit.enabled: true
       |	analyzer.bundle.audit.path: null
       |	analyzer.bundle.audit.working.directory: null
+      |	analyzer.cargo.audit.enabled: true
+      |	analyzer.cargo.audit.path: null
       |	analyzer.carthage.enabled: true
       |	analyzer.central.bearertoken: null
       |	analyzer.central.enabled: true
@@ -70,6 +72,8 @@ class ListSettingsSuite extends munit.FunSuite {
       |	analyzer.golang.dep.enabled: true
       |	analyzer.golang.mod.enabled: true
       |	analyzer.golang.path: null
+      |	analyzer.golang.vulncheck.enabled: false
+      |	analyzer.golang.vulncheck.path: null
       |	analyzer.hint.enabled: true
       |	analyzer.jar.enabled: true
       |	analyzer.knownexploited.enabled: true
@@ -166,7 +170,7 @@ class ListSettingsSuite extends munit.FunSuite {
       |	kev.password: null
       |	kev.url: https://www.cisa.gov/sites/default/files/feeds/known_exploited_vulnerabilities.json
       |	kev.user: null
-      |	max.download.threads: 1
+      |	max.download.threads: 2
       |	nvd.api.check.validforhours: 4
       |	nvd.api.datafeed.bearertoken: null
       |	nvd.api.datafeed.password: null
@@ -183,7 +187,7 @@ class ListSettingsSuite extends munit.FunSuite {
       |	nvd.api.results.per.page: null
       |	odc.analysis.timeout: 180
       |	odc.application.name: Dependency-Check Core
-      |	odc.application.version: 13.0.0
+      |	odc.application.version: 13.1.0
       |	odc.autoupdate: true
       |	odc.ecosystem.maxquerylimit.: null
       |	odc.ecosystem.maxquerylimit.default: 100
